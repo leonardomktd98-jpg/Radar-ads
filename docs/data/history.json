@@ -770,6 +770,12 @@
         "timestamp": "2026-11-27T20:26:03.403Z",
         "count": 100,
         "approx": true
+      },
+      {
+        "date": "2026-11-28",
+        "timestamp": "2026-11-28T19:15:07.545Z",
+        "count": 120,
+        "approx": true
       }
     ],
     "lastError": null
