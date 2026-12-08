@@ -818,6 +818,12 @@
         "timestamp": "2026-12-06T19:37:04.965Z",
         "count": 95,
         "approx": true
+      },
+      {
+        "date": "2026-12-08",
+        "timestamp": "2026-12-08T00:55:46.701Z",
+        "count": 83,
+        "approx": true
       }
     ],
     "lastError": null
