@@ -962,6 +962,12 @@
         "timestamp": "2027-01-01T19:11:26.954Z",
         "count": 78,
         "approx": true
+      },
+      {
+        "date": "2027-01-02",
+        "timestamp": "2027-01-02T17:39:09.207Z",
+        "count": 78,
+        "approx": true
       }
     ],
     "lastError": null
